@@ -1,3 +1,4 @@
+
 # 🚀 Assistant IA Métier - TechCorp (RAG System)
 
 [![Python](https://img.shields.io/badge/Python-3.11+-blue?logo=python&style=flat-square)](https://www.python.org/)
@@ -274,3 +275,7 @@ test:   Ajout de tests
 
 ---
 
+=======
+# Assistant_IA
+POC d'assistant IA avec RAG pour interroger la base de connaissances interne
+>>>>>>> 0e83584effc1473a83b4e0e6eb46f901600648e8
